@@ -13,7 +13,7 @@ The extracted used in this application is inspired from the website https://heal
 4. Total number of doctors by zipcode (The last five digit of the address; numeric field)i. i.e., 222 New Rd, Linwood, NJ 08221 <- zipcode
 
 _Output of the Report so generated_
-https://drive.google.com/open?id=1JTSHWC5UYUtd3X7t61LfQBWg8oBH0oOC
+https://github.com/RastogiAbhijeet/python_elasticsearch_businesscase/blob/master/summ2.png?raw=true
 
 ***
 
